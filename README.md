@@ -22,3 +22,7 @@ dotnet run --project WinCalendar.App/WinCalendar.App.csproj
 
 - **Phase 1**: Core parity (Day/Week/Work Week/Month views, events, recurrence/search, templates, categories, settings/theme basics, ICS import/export, backup/restore)
 - **Phase 2**: Countdown cards and PDF export parity
+
+## Licence
+
+Original material owned by Ken Boyle in this revision is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party material keeps its own terms.
